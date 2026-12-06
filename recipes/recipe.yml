@@ -61,6 +61,7 @@ modules:
         - intel-compute-runtime
         - intel-level-zero
         - oneapi-level-zero
+        - intel-npu-driver
         - micro
         - starship
         - libavcodec-freeworld
